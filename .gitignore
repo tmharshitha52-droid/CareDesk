@@ -1,0 +1,107 @@
+﻿# Environment files and local secrets
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
+*.local
+*.local.*
+
+# Secret material and credential exports
+*.secret
+*.secrets
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+secrets.*
+**/secrets.*
+credentials.*
+**/credentials.*
+
+# Python virtual environments and generated files
+.venv/
+venv/
+env/
+ENV/
+**/.venv/
+**/venv/
+**/env/
+**/ENV/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Python test, type-check, and coverage caches
+.pytest_cache/
+**/.pytest_cache/
+.mypy_cache/
+**/.mypy_cache/
+.ruff_cache/
+**/.ruff_cache/
+.hypothesis/
+**/.hypothesis/
+.tox/
+**/.tox/
+.nox/
+**/.nox/
+.coverage
+.coverage.*
+coverage/
+htmlcov/
+
+# Node dependencies and frontend build output
+node_modules/
+**/node_modules/
+frontend/dist/
+frontend/build/
+dist/
+build/
+.vite/
+**/.vite/
+
+# JavaScript test output and caches
+.nyc_output/
+**/.nyc_output/
+.jest/
+**/.jest/
+playwright-report/
+test-results/
+coverage-final.json
+
+# Logs and temporary files
+*.log
+logs/
+**/logs/
+*.tmp
+*.temp
+*.bak
+*.orig
+*.swp
+*.swo
+*~
+
+# IDE and editor files
+.idea/
+.vscode/
+.fleet/
+*.code-workspace
+*.suo
+*.user
+
+# Operating system files
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+desktop.ini
+
+# Local Vercel state and caches
+.vercel/
+**/.vercel/

@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+  --color-primary: #005eb8;
+  --color-primary-hover: #004b93;
+  --color-on-primary: #ffffff;
+  --color-primary-tint: #e8f1fa;
+  --color-secondary: #004a45;
+  --color-secondary-tint: #e6f0ef;
+  --color-background: #f0f4f5;
+  --color-surface: #ffffff;
+  --color-surface-subtle: #f8fafb;
+  --color-surface-hover: #f4f7f8;
+  --color-text: #212b32;
+  --color-text-muted: #52616b;
+  --color-border: #d8e0e5;
+  --color-border-strong: #b8c4cc;
+  --color-success: #007f3b;
+  --color-success-bg: #e6f4ec;
+  --color-warning: #664a0b;
+  --color-warning-bg: #fff1d2;
+  --color-warning-border: #e6c775;
+  --color-danger: #d5281b;
+  --color-danger-hover: #b22015;
+  --color-danger-bg: #fdeceb;
+  --font-family: 'Inter', sans-serif;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; min-height: 100vh; background: var(--color-background); color: var(--color-text); font-family: var(--font-family); font-size: 14px; -webkit-font-smoothing: antialiased; }
+button, input, select { font: inherit; }
+button { cursor: pointer; }
+button:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid var(--color-primary); outline-offset: 2px; }
